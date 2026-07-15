@@ -1,1 +1,36 @@
-# Super-Gross-Gross
+# 💰 Super Gross / Net Maaş Kalkulyatoru
+
+## 📌 Cədvəl haqqında
+
+Bu cədvəl Microsoft Excel proqramında hazırlanmış əməkhaqqı kalkulyatorudur. Kalkulyator dövlət və qeyri-dövlət sektorları üçün əməkhaqqı hesablamalarını avtomatik həyata keçirir.
+
+İstifadəçi Gross əməkhaqqını daxil etdikdə gəlir vergisi, məcburi dövlət sosial sığortası (MDSS), işsizlikdən sığorta, icbari tibbi sığorta, işəgötürənin ödəyəcəyi məbləğ və Super Gross məbləği avtomatik hesablanır.
+
+---
+
+## ✨ Əsas imkanlar
+
+- Dövlət və neft sektoru üzrə hesablamalar
+- Qeyri-dövlət və qeyri-neft sektoru üzrə hesablamalar
+- Avtomatik Excel düsturları
+- Net maaşın avtomatik hesablanması
+- İşəgötürənin ödəyəcəyi məbləğin hesablanması
+- Super Gross məbləğinin hesablanması
+- Hesablanma qaydalarının ayrıca göstərilməsi
+
+---
+
+## 📷 Layihədən görüntü
+
+
+---
+
+## 🎯 Layihənin məqsədi
+
+Bu layihə mühasibatlıq sahəsində əməkhaqqı hesablamalarının Excel vasitəsilə avtomatlaşdırılması məqsədilə hazırlanmışdır. Layihə həm praktiki istifadə, həm də GitHub portfoliomun bir hissəsi kimi nəzərdə tutulmuşdur.
+
+---
+
+## 👩‍💼 Müəllif
+
+**Cəmilə Ağazadə**
