@@ -20,14 +20,9 @@ Bu cədvəl Microsoft Excel proqramında hazırlanmış əməkhaqqı kalkulyator
 
 ---
 
-## 📷 Layihədən görüntü
+## 🎯 Cədvəlin məqsədi
 
-
----
-
-## 🎯 Layihənin məqsədi
-
-Bu layihə mühasibatlıq sahəsində əməkhaqqı hesablamalarının Excel vasitəsilə avtomatlaşdırılması məqsədilə hazırlanmışdır. Layihə həm praktiki istifadə, həm də GitHub portfoliomun bir hissəsi kimi nəzərdə tutulmuşdur.
+Bu cədvəl mühasibatlıq sahəsində əməkhaqqı hesablamalarının Excel vasitəsilə avtomatlaşdırılması məqsədilə hazırlanmışdır. Layihə həm praktiki istifadə, həm də GitHub portfoliomun bir hissəsi kimi nəzərdə tutulmuşdur.
 
 ---
 
