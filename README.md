@@ -26,6 +26,12 @@ Bu cədvəl mühasibatlıq sahəsində əməkhaqqı hesablamalarının Excel vas
 
 ---
 
+## 📷 Cədvəldən görüntü
+
+![Super Gross Kalkulyatoru](Super Gross.png)
+
+---
+
 ## 👩‍💼 Müəllif
 
 **Cəmilə Ağazadə**
